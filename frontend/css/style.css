@@ -1,0 +1,25 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: system-ui, sans-serif; color: #1a1a1a; }
+
+header {
+  background: #1f6f3e;
+  color: white;
+  padding: 1rem 1.5rem;
+}
+header p { opacity: 0.9; font-size: 0.9rem; }
+
+main {
+  display: flex;
+  height: calc(100vh - 72px);
+}
+
+#map { flex: 1; }
+
+#panel {
+  width: 320px;
+  padding: 1.5rem;
+  border-left: 1px solid #ddd;
+  overflow-y: auto;
+}
+#panel h2 { margin-bottom: 0.75rem; font-size: 1.1rem; }

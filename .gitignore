@@ -1,0 +1,20 @@
+# Environnement
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node (si ajouté plus tard)
+node_modules/
+
+# Données brutes volumineuses (à adapter si vous voulez les versionner)
+db/data_raw/*.csv
+db/data_raw/*.geojson
+
+# OS / éditeurs
+.DS_Store
+.vscode/
+.idea/
