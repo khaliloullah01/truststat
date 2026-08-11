@@ -8,7 +8,7 @@ de l'ANSD — Hackathon Challenge Open Data ANSD, 20 ans de l'ANSD (2026).
 **Prérequis : Docker Desktop installé** (voir docker.com/products/docker-desktop).
 
 ```bash
-git clone <URL_DU_DEPOT>
+git clone https://github.com/khaliloullah01/truststat.git
 cd truststat
 cp .env.example .env
 docker compose up --build
@@ -62,9 +62,9 @@ truststat/
 
 | Personne | Dossier principal | Responsabilité |
 |---|---|---|
-| Personne 1 | `backend/app/routes.py`, `integrite.py` | API, sécurité, registre SHA-256 |
-| Personne 2 | `backend/app/indice.py`, `import_data.py`, `db/data_raw/` | Données, calcul de l'indice, IA |
-| Personne 3 | `frontend/` | Carte, tableaux de bord |
+| **Khalil** | `backend/app/routes.py`, `integrite.py` | API, sécurité, registre SHA-256 |
+| **Ndèye Kébé** | `backend/app/indice.py`, `import_data.py`, `db/data_raw/` | Données, calcul de l'indice, IA |
+| **Ndèye Marie** | `frontend/` | Carte, tableaux de bord |
 
 ## Workflow Git
 
